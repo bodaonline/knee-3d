@@ -1,5 +1,6 @@
 # Interactive 3D human knee anatomy simulator
-Created with GP-6.3 Astra medium based on below prompt. GPT took 5 minutes for this. Took me longer to write the prompt. Download the file knee-3d-offline.html above, open it in your browser, enjoy! Works offline.
+Created with GP-6.3 Astra medium based on below prompt. GPT took 5 minutes for this. Download the file index.html above, open it in your browser, enjoy! Works offline. Or visit: https://bodaonline.github.io/knee-3d/
+
 The prompt:
 I would like a detailed, interactive 3D modell of the human knee. 
 Detailed 3D model of the human knee with 10cm of the bones showing above and below.
